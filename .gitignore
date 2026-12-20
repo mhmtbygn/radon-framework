@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/
+archived/
+figures*/
+manuscript_source/
+*.docx
+*.png
+*.pdf
+*.pkl
+*.npz
+*.csv
